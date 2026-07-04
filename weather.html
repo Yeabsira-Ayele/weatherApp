@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="weather.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        
+        <div class="search-bar-container">
+           <input type="text" class="search-bar" placeholder="Enter a city name to find it's weather">
+           <button class="search-icon">🔍</button>
+<!-- 
+           <span class="search-icon">🔍</span> -->
+        </div>
+          
+        <div class="weather-info">
+            <h1 class="places"></h1>
+            <p class="temperature"></p>
+           <p class="description"></p>
+        </div>
+        
+    <div class="be-here">
+        <div class="weather-details">
+            <div class="detail">
+                <span class="label">Humidity</span>
+                <span class="valueH"></span>
+            </div>
+            <div class="detail">
+                <span class="label">Wind Speed</span>
+                <span class="valueWS"></span>
+            </div>
+            <div class="detail">
+                <span class="label">Pressure</span>
+                <span class="valueP"></span>
+            </div>
+        </div>
+       </div>   
+    </div>
+    <script src="weather.js"></script>
+</body>
+</html>
